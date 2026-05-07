@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YSD Daily Safety Inspection — Sheldon Fire Station #5 — 05/04/2026</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800&family=Barlow:wght@400;500;600&display=swap');
+  :root{--red:#C62828;--black:#1A1A1A;--dark:#2E2E2E;--mid:#666;--light:#F4F4F4;--border:#DADADA;--white:#FFFFFF;--sec-bg:#1A1A1A;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:'Barlow',sans-serif;background:#E0E0E0;color:var(--black);font-size:14px;line-height:1.6;}
+  .page{max-width:900px;margin:20px auto;background:var(--white);border:1px solid var(--border);box-shadow:0 3px 16px rgba(0,0,0,.12);}
+  .report-header{display:grid;grid-template-columns:1fr 1fr;border-bottom:4px solid var(--red);}
+  .header-left{padding:20px 24px;border-right:1px solid var(--border);}
+  .company-name{font-family:'Barlow Condensed',sans-serif;font-size:clamp(22px,4vw,30px);font-weight:800;color:var(--red);line-height:1.1;}
+  .company-sub{font-size:11px;color:var(--mid);margin-top:4px;text-transform:uppercase;letter-spacing:.5px;}
+  .header-right{padding:20px 24px;display:flex;flex-direction:column;justify-content:center;align-items:flex-end;}
+  .report-title{font-family:'Barlow Condensed',sans-serif;font-size:clamp(16px,3vw,22px);font-weight:800;color:var(--black);letter-spacing:1px;text-transform:uppercase;text-align:right;line-height:1.2;}
+  .report-badge{display:inline-block;background:var(--red);color:var(--white);font-family:'Barlow Condensed',sans-serif;font-size:13px;font-weight:700;padding:3px 12px;margin-top:7px;letter-spacing:1px;}
+  .sec-hdr{background:var(--sec-bg);color:var(--white);font-family:'Barlow Condensed',sans-serif;font-size:13px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:8px 24px;border-left:5px solid var(--red);}
+  .info-grid{display:grid;grid-template-columns:repeat(3,1fr);}
+  .info-cell{padding:10px 16px;border-right:1px solid var(--border);border-bottom:1px solid var(--border);}
+  .info-cell:nth-child(3n){border-right:none;}
+  .info-label{font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.8px;color:var(--mid);margin-bottom:3px;}
+  .info-value{font-size:13px;font-weight:600;color:var(--black);}
+  .checklist-section{padding:16px 24px 20px;}
+  .checklist-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+  .check-item{display:flex;align-items:center;gap:10px;padding:8px 12px;border:1px solid var(--border);border-radius:3px;background:var(--light);font-size:13px;color:var(--dark);}
+  .check-item::before{content:"—";color:var(--mid);flex-shrink:0;}
+  .obs-section{padding:16px 24px 20px;}
+  .obs-item{padding:10px 14px;margin-bottom:8px;border-radius:3px;border:1px solid var(--border);background:var(--light);}
+  .obs-item:last-child{margin-bottom:0;}
+  .obs-text{font-size:13px;color:var(--dark);line-height:1.55;}
+  .obs-text strong{color:var(--black);display:block;margin-bottom:2px;font-size:13px;font-weight:700;}
+  .workers-section{padding:16px 24px 24px;}
+  .worker-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+  .worker-card{border:1px solid var(--border);background:var(--light);overflow:hidden;display:flex;flex-direction:column;}
+  .worker-card img{width:100%;height:200px;object-fit:cover;object-position:center 15%;display:block;border-bottom:1px solid var(--border);}
+  .worker-info{padding:8px 10px;}
+  .worker-name{font-family:'Barlow Condensed',sans-serif;font-size:14px;font-weight:700;color:var(--black);line-height:1.2;}
+  .worker-role{font-size:11px;font-weight:600;color:var(--red);text-transform:uppercase;letter-spacing:.5px;margin-top:3px;}
+  .worker-team{font-size:11px;color:var(--mid);margin-top:2px;}
+  .photos-section{padding:16px 24px 24px;}
+  .photo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+  .photo-card{border:1px solid var(--border);overflow:hidden;border-radius:2px;}
+  .photo-card img{width:100%;height:200px;object-fit:cover;display:block;}
+  .report-footer{background:var(--sec-bg);color:#AAA;padding:10px 24px;display:flex;justify-content:space-between;font-size:11px;flex-wrap:wrap;gap:6px;}
+  @media(max-width:640px){body{background:#fff;}.page{margin:0;border:none;box-shadow:none;}.report-header{grid-template-columns:1fr;}.header-left{border-right:none;border-bottom:1px solid var(--border);padding:16px;}.header-right{align-items:flex-start;padding:14px 16px;}.report-title{text-align:left;}.info-grid{grid-template-columns:1fr 1fr;}.info-cell:nth-child(3n){border-right:1px solid var(--border);}.info-cell:nth-child(2n){border-right:none;}.sec-hdr{padding:8px 16px;font-size:12px;}.checklist-section,.obs-section,.photos-section,.workers-section{padding:12px 16px 16px;}.checklist-grid{grid-template-columns:1fr;}.worker-grid{grid-template-columns:repeat(2,1fr);gap:10px;}.worker-card img{height:170px;}.photo-grid{grid-template-columns:1fr 1fr;gap:10px;}.photo-card img{height:150px;}.report-footer{padding:10px 16px;flex-direction:column;gap:4px;}}
+  @media(max-width:380px){.photo-grid{grid-template-columns:1fr;}.photo-card img{height:220px;}.info-grid{grid-template-columns:1fr;}.info-cell:nth-child(2n){border-right:none;}.worker-grid{grid-template-columns:1fr 1fr;}}
+  @media print{body{background:white;}.page{box-shadow:none;margin:0;max-width:100%;border:none;}.worker-grid{grid-template-columns:repeat(3,1fr);}.photo-grid{grid-template-columns:repeat(3,1fr);}.photo-card img{height:180px;}.worker-card img{height:180px;}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="report-header">
+    <div class="header-left"><div class="company-name">Young &amp; Sons Drywall</div><div class="company-sub">Houston, TX &nbsp;·&nbsp; Safety &amp; Quality Documentation</div></div>
+    <div class="header-right"><div class="report-title">Daily Safety Inspection<br>Sheldon Fire Station #5</div><div class="report-badge">05 / 04 / 2026</div></div>
+  </div>
+  <div class="sec-hdr">Report Information</div>
+  <div class="info-grid">
+    <div class="info-cell"><div class="info-label">Job Site</div><div class="info-value">Sheldon Fire Station #5</div></div>
+    <div class="info-cell"><div class="info-label">Inspection Date</div><div class="info-value">May 4, 2026</div></div>
+    <div class="info-cell"><div class="info-label">Report Type</div><div class="info-value">Daily Safety Inspection</div></div>
+    <div class="info-cell"><div class="info-label">Inspected By</div><div class="info-value">Jorge Vasquez</div></div>
+    <div class="info-cell"><div class="info-label">Title</div><div class="info-value">Safety Officer</div></div>
+    <div class="info-cell"><div class="info-label">Company</div><div class="info-value">Young &amp; Sons Drywall, L.P.</div></div>
+    <div class="info-cell"><div class="info-label">Weather</div><div class="info-value">78°F</div></div>
+    <div class="info-cell"><div class="info-label">Time of Inspection</div><div class="info-value">1:30 PM</div></div>
+    <div class="info-cell"><div class="info-label">PO#</div><div class="info-value">4044</div></div>
+  </div>
+  <div class="sec-hdr">Safety Checklist</div>
+  <div class="checklist-section"><div class="checklist-grid">
+    <div class="check-item">Hard hats worn by all workers</div>
+    <div class="check-item">Safety glasses / eye protection in use</div>
+    <div class="check-item">High-visibility vests worn where required</div>
+    <div class="check-item">Proper footwear observed on all workers</div>
+    <div class="check-item">Work gloves in use — MaxiFlex Ultimate</div>
+    <div class="check-item">Tools in good condition, no modifications</div>
+    <div class="check-item">Work area free of unnecessary obstructions</div>
+    <div class="check-item">Stilts used correctly and secured properly</div>
+    <div class="check-item">Fall protection harness inspected and in use</div>
+    <div class="check-item">Ladder inspected and used correctly</div>
+    <div class="check-item">First aid kit present and accessible</div>
+    <div class="check-item">Fire extinguisher present and tagged</div>
+  </div></div>
+  <div class="sec-hdr">Safety Observations</div>
+  <div class="obs-section">
+    <div class="obs-item"><div class="obs-text"><strong>PPE Compliance — Satisfactory</strong>All workers observed on site were wearing hard hats, safety glasses, and work gloves. High-visibility vests were in use where required. No PPE violations observed.</div></div>
+    <div class="obs-item"><div class="obs-text"><strong>Fall Protection — Inspected &amp; Compliant</strong>Full-body harness and snap hooks inspected and found in good working condition. No damage, fraying, or defects observed. Worker properly equipped for elevated work.</div></div>
+    <div class="obs-item"><div class="obs-text"><strong>Ladder Inspection — Passed</strong>Werner fiberglass stepladder (Type IAA, 375 lb rated) inspected on site. YSD-marked, safety labels intact, spreaders locked, four feet on floor. No damage or defects found.</div></div>
+    <div class="obs-item"><div class="obs-text"><strong>Gang Box — Inspected &amp; Compliant</strong>YSD gang box inspected. Contents included First Aid Kit (Class A, 50-person), 10 lb ABC fire extinguisher with valid tag, face shields, YSD Safety Manual, SDS Booklet, and Occucare Industrial Medicine information. All items present and accessible.</div></div>
+    <div class="obs-item"><div class="obs-text"><strong>Tools &amp; Equipment — Good Condition</strong>All tools inspected on site were found in good working condition. No unauthorized modifications or damage observed on any tools or equipment.</div></div>
+    <div class="obs-item"><div class="obs-text"><strong>Exterior Wall Work — Active &amp; Safe</strong>Crews observed actively performing exterior metal stud framing and insulation board installation. Fire extinguisher staged at cut-off saw location per OSHA requirements. Work performed safely and in an organized manner.</div></div>
+    <div class="obs-item"><div class="obs-text"><strong>Work in Progress — Active &amp; Organized</strong>Crews actively engaged in drywall hanging, cement board installation, finishing, and taping operations throughout the building interior. Work areas were organized and all tasks performed in a safe and controlled manner.</div></div>
+  </div>
+  <div class="sec-hdr">Personnel on Site — 6 Workers</div>
+  <div class="workers-section"><div class="worker-grid">
+    <div class="worker-card"><img src="photos/worker_01.jpg" alt="Miguel Garibay" loading="lazy"/><div class="worker-info"><div class="worker-name">Miguel Garibay</div><div class="worker-role">Foreman</div><div class="worker-team">Miguel's Team</div></div></div>
+    <div class="worker-card"><img src="photos/worker_02.jpg" alt="Guessler Sanchez" loading="lazy"/><div class="worker-info"><div class="worker-name">Guessler Sanchez</div><div class="worker-role">Hanger</div><div class="worker-team">Nelson's Team</div></div></div>
+    <div class="worker-card"><img src="photos/worker_03.jpg" alt="Arturo Rodriguez" loading="lazy"/><div class="worker-info"><div class="worker-name">Arturo Rodriguez</div><div class="worker-role">Hanger</div><div class="worker-team">Nelson's Team</div></div></div>
+    <div class="worker-card"><img src="photos/worker_04.jpg" alt="Jimmie Diaz" loading="lazy"/><div class="worker-info"><div class="worker-name">Jimmie Diaz</div><div class="worker-role">Finisher</div><div class="worker-team">Virgilio's Team</div></div></div>
+    <div class="worker-card"><img src="photos/worker_05.jpg" alt="Wilmer Diaz" loading="lazy"/><div class="worker-info"><div class="worker-name">Wilmer Diaz</div><div class="worker-role">Finisher</div><div class="worker-team">Virgilio's Team</div></div></div>
+    <div class="worker-card"><img src="photos/worker_06.jpg" alt="Deyci Rayo" loading="lazy"/><div class="worker-info"><div class="worker-name">Deyci Rayo</div><div class="worker-role">Framer</div><div class="worker-team">Miguel's Team</div></div></div>
+  </div></div>
+  <div class="sec-hdr">PPE Inspection — Safety Glasses — 4 Photos</div>
+  <div class="photos-section"><div class="photo-grid">
+    <div class="photo-card"><img src="photos/ppe_glasses_01.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/ppe_glasses_02.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/ppe_glasses_03.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/ppe_glasses_04.jpg" loading="lazy"/></div>
+  </div></div>
+  <div class="sec-hdr">PPE Inspection — Safety Gloves — 3 Photos</div>
+  <div class="photos-section"><div class="photo-grid">
+    <div class="photo-card"><img src="photos/ppe_gloves_01.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/ppe_gloves_02.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/ppe_gloves_03.jpg" loading="lazy"/></div>
+  </div></div>
+  <div class="sec-hdr">Fall Protection Inspection — 3 Photos</div>
+  <div class="photos-section"><div class="photo-grid">
+    <div class="photo-card"><img src="photos/fall_01.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/fall_02.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/fall_03.jpg" loading="lazy"/></div>
+  </div></div>
+  <div class="sec-hdr">Ladder Inspection — 4 Photos</div>
+  <div class="photos-section"><div class="photo-grid">
+    <div class="photo-card"><img src="photos/ladder_01.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/ladder_02.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/ladder_03.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/ladder_04.jpg" loading="lazy"/></div>
+  </div></div>
+  <div class="sec-hdr">Gang Box — 9 Photos</div>
+  <div class="photos-section"><div class="photo-grid">
+    <div class="photo-card"><img src="photos/gangbox_01.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/gangbox_02.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/gangbox_03.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/gangbox_04.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/gangbox_05.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/gangbox_06.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/gangbox_07.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/gangbox_08.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/gangbox_09.jpg" loading="lazy"/></div>
+  </div></div>
+  <div class="sec-hdr">Exterior Wall — 7 Photos</div>
+  <div class="photos-section"><div class="photo-grid">
+    <div class="photo-card"><img src="photos/ext_01.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/ext_02.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/ext_03.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/ext_04.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/ext_05.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/ext_06.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/ext_07.jpg" loading="lazy"/></div>
+  </div></div>
+  <div class="sec-hdr">Photo Documentation — 12 Photos</div>
+  <div class="photos-section"><div class="photo-grid">
+    <div class="photo-card"><img src="photos/work_01.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/work_02.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/work_03.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/work_04.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/work_05.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/work_06.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/work_07.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/work_08.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/work_09.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/work_10.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/work_11.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/work_12.jpg" loading="lazy"/></div>
+  </div></div>
+  <div class="sec-hdr">Tools &amp; Equipment — 3 Photos</div>
+  <div class="photos-section"><div class="photo-grid">
+    <div class="photo-card"><img src="photos/tools_01.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/tools_02.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/tools_03.jpg" loading="lazy"/></div>
+  </div></div>
+  <div class="sec-hdr">Room 124 — Restrooms — 6 Photos</div>
+  <div class="photos-section"><div class="photo-grid">
+    <div class="photo-card"><img src="photos/room124_01.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/room124_02.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/room124_03.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/room124_04.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/room124_05.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/room124_06.jpg" loading="lazy"/></div>
+  </div></div>
+  <div class="sec-hdr">Future Scaffold — 3 Photos</div>
+  <div class="photos-section"><div class="photo-grid">
+    <div class="photo-card"><img src="photos/scaffold_01.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/scaffold_02.jpg" loading="lazy"/></div>
+    <div class="photo-card"><img src="photos/scaffold_03.jpg" loading="lazy"/></div>
+  </div></div>
+  <div class="report-footer">
+    <span>Young &amp; Sons Drywall, L.P. &nbsp;·&nbsp; Houston, TX &nbsp;·&nbsp; Tel. 713.680.0148</span>
+    <span>Daily Safety Inspection · Retain on File · PO# 4044</span>
+  </div>
+</div>
+</body>
+</html>
